@@ -1,0 +1,7 @@
+"""
+Optional: Install this if you want hand gesture detection with MediaPipe
+Gesture recognition will work without this, but won't show hand landmarks
+"""
+
+# Optional MediaPipe for advanced hand detection
+mediapipe==0.10.9
